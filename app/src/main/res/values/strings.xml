@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Milk Tea App</string>
+    <string name="milktea">Milk Tea</string>
+    <string name="rumberioshop">Rumberio Shop</string>
+    <string name="register"/>
+    <string name="username">User Name</string>
+    <string name="Email">Email</string>
+    <string name="alreadyhaveaccount">Already Have An Account</string>
+    <string name="Signup">Sign Up</string>
+    <string name="passwprd">Frogotten Password</string>
+    <string name="account">Don't Have An Account</string>
+    <string name="textName">Hi Alex</string>
+    <string name="setting">Setting</string>
+    <string name="payment">Payment</string>
+    <string name="family">Family</string>
+    <string name="message">Message</string>
+    <string name="manageaccount">Manage Account</string>
+    <string name="saved">Saved</string>
+    <string name="verified">Verified</string>
+    <string name="cart">Cart</string>
+    <string name="hi">What would you  like to Order Today</string>
+    <string name="description">Description</string>
+    <string name="confirmchange">Confirm Change</string>
+
+
+
+
+
+
+</resources>
